@@ -64,7 +64,7 @@ const ContactForm = () => {
       setIsSubmitting(true);
   
       // 2️⃣ Send data to Node.js backend
-      const res = await fetch("http://localhost:5050/api/leads", {
+      const res = await fetch("https://clientbackend-5az6.onrender.com/api/leads", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

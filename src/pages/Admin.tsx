@@ -25,7 +25,7 @@ const Admin = () => {
       return;
     }
 
-    fetch("http://localhost:5050/api/leads", {
+    fetch("https://clientbackend-5az6.onrender.com/api/leads", {
       headers: {
         Authorization: token,   // 🔐 Send JWT to backend
       },
